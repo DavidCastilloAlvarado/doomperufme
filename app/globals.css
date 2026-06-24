@@ -14,4 +14,5 @@
 html {
   background-color: var(--color-background1);
   color: var(--color-primary1);
+  scroll-behavior: smooth;
 }

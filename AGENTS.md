@@ -18,6 +18,7 @@ as a main feature in the homepage
 As an agent you always implement using this skills
 - context7 : for exact documentation, never guess api integrations or library implementations.
 - playwright-cli: use --headed flag to visualize what are you doing
+- imggen-image-generation: use when the user asks to create, generate, or edit images for the project. Located in `generator/` with `poetry run --directory generator imggen`.
 
 ## Playwright CLI Verification Checklist
 At the end of every implementation, verify with playwright-cli:

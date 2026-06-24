@@ -1,0 +1,23 @@
+[project]
+name = "imggen"
+version = "0.1.0"
+description = "Azure OpenAI image generation CLI"
+authors = [
+    {name = "david"}
+]
+requires-python = "^3.10"
+dependencies = [
+    "openai (>=2.43.0,<3.0.0)",
+    "typer (>=0.26.7,<0.27.0)"
+]
+
+[project.scripts]
+imggen = "src.cli:app"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{include = "src"}]

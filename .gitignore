@@ -9,5 +9,12 @@ npm-debug.log*
 .vscode
 coverage
 *.md.backup
-playwright-cli
+.playwright-cli
 tmp
+.opencode
+generator/*.png
+# Generator artifacts
+generator/*.png
+generator/*.webp
+generator/*.jpg
+generator/*.jpeg

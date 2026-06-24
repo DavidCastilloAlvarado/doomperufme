@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Resultados de segunda vuelta",
+    "date": "23rd Jun, 2026",
+    "url": "https://resultadosegundavuelta.onpe.gob.pe/main/resumen",
+    "image": "/images/Resultados.png"
+  },
+  {
+    "id": 2,
+    "title": "Cambio de ley electoral a Favor de Fuerza popular",
+    "date": "18th Jun, 2026",
+    "url": "https://larepublica.pe/politica/2026/06/18/rosa-maria-palacios-cambio-legal-favorece-a-fuerza-popular-319248",
+    "image": "/images/news/card-2-republica.webp"
+  },
+  {
+    "id": 3,
+    "title": "Grand Theft Auto 6 Trailer is coming soon!",
+    "date": "8th Nov, 2023",
+    "url": "https://yourcountdown.to/article/grand-theft-auto-6-trailer-is-coming-soon",
+    "image": "/images/news/card-3.webp"
+  }
+]

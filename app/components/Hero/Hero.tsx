@@ -3,7 +3,10 @@ import { TARGET_DATE, TARGET_LABEL } from '../../styles/theme';
 
 export default function Hero() {
   return (
-    <section className="relative flex flex-col items-center justify-center min-h-screen text-center px-4 overflow-hidden">
+    <section
+      id="hero"
+      className="relative flex flex-col items-center justify-center min-h-screen text-center px-4 overflow-hidden"
+    >
       <div className="absolute inset-0 bg-gradient-to-br from-[var(--color-background3)] via-[var(--color-background1)] to-[var(--color-background2)]" />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(56,189,248,0.08),transparent_70%)]" />
 
