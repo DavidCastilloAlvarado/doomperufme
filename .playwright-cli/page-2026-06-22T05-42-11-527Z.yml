@@ -1,0 +1,17 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - heading "JURAMENTO PRESIDENCIAL PERU 2026" [level=1] [ref=e6]:
+      - text: JURAMENTO PRESIDENCIAL
+      - text: PERU 2026
+    - paragraph [ref=e10]: Countdown to 28th July 2026 at 12:00PM (Peru Time)
+  - generic [ref=e13]:
+    - heading "DUALIDAD" [level=2] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - heading "Construcción" [level=3] [ref=e17]
+        - paragraph [ref=e18]: La reconstrucción de una nación comienza con la visión de su pueblo.
+      - generic [ref=e19]:
+        - heading "Destrucción" [level=3] [ref=e20]
+        - paragraph [ref=e21]: Lo que cae da paso a lo que se levanta. El fin es un nuevo comienzo.
+  - button "Open Next.js Dev Tools" [ref=e27] [cursor=pointer]:
+    - img [ref=e28]

@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+:root {
+  --color-primary1: #e2e8f0;
+  --color-primary2: #94a3b8;
+  --color-background1: #0f172a;
+  --color-background2: #1e293b;
+  --color-background3: #0a0f1e;
+  --color-accent1: #38bdf8;
+  --color-accent2: #22d3ee;
+  --color-button: #0ea5e9;
+}
+
+html {
+  background-color: var(--color-background1);
+  color: var(--color-primary1);
+}
