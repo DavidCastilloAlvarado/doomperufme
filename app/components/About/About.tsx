@@ -57,7 +57,7 @@ export default function About() {
                 <span className="text-[var(--color-accent1)] mt-1">▸</span>
                 <span className="text-[var(--color-primary2)]">
                   <strong className="text-[var(--color-primary1)]">
-                    Abril 2026:
+                    12 de abril de 2026:
                   </strong>{' '}
                   Primera vuelta electoral
                 </span>
@@ -66,7 +66,7 @@ export default function About() {
                 <span className="text-[var(--color-accent1)] mt-1">▸</span>
                 <span className="text-[var(--color-primary2)]">
                   <strong className="text-[var(--color-primary1)]">
-                    Mayo 2026:
+                    7 de junio de 2026:
                   </strong>{' '}
                   Segunda vuelta electoral (si aplica)
                 </span>
@@ -75,9 +75,36 @@ export default function About() {
                 <span className="text-[var(--color-accent1)] mt-1">▸</span>
                 <span className="text-[var(--color-primary2)]">
                   <strong className="text-[var(--color-primary1)]">
+                    3 de julio de 2026:
+                  </strong>{' '}
+                  Inicio del proceso de proclamación
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[var(--color-accent1)] mt-1">▸</span>
+                <span className="text-[var(--color-primary2)]">
+                  <strong className="text-[var(--color-primary1)]">
+                    7 de julio de 2026:
+                  </strong>{' '}
+                  Cierre del proceso de proclamación (plazo definitivo, sin prórroga)
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[var(--color-accent1)] mt-1">▸</span>
+                <span className="text-[var(--color-primary2)]">
+                  <strong className="text-[var(--color-primary1)]">
                     Julio 2026:
                   </strong>{' '}
-                  Juramento Presidencial - 28 de julio
+                  Proclamación oficial del presidente electo por el Pleno del JNE
+                </span>
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="text-[var(--color-accent1)] mt-1">▸</span>
+                <span className="text-[var(--color-primary2)]">
+                  <strong className="text-[var(--color-primary1)]">
+                    28 de julio de 2026:
+                  </strong>{' '}
+                  Juramento Presidencial
                 </span>
               </li>
             </ul>

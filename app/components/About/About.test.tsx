@@ -35,7 +35,11 @@ describe('About', () => {
 
   it('renders cronograma dates', () => {
     render(<About />);
-    expect(screen.getByText(/Abril 2026/)).toBeTruthy();
+    expect(screen.getByText(/12 de abril de 2026/)).toBeTruthy();
+    expect(screen.getByText(/7 de junio de 2026/)).toBeTruthy();
+    expect(screen.getByText(/3 de julio de 2026/)).toBeTruthy();
+    expect(screen.getByText(/7 de julio de 2026/)).toBeTruthy();
     expect(screen.getByText(/Julio 2026/)).toBeTruthy();
+    expect(screen.getByText(/28 de julio de 2026/)).toBeTruthy();
   });
 });
