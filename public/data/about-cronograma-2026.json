@@ -1,0 +1,26 @@
+[
+  {
+    "date": "12 de abril de 2026",
+    "description": "Primera vuelta electoral"
+  },
+  {
+    "date": "7 de junio de 2026",
+    "description": "Segunda vuelta electoral (si aplica)"
+  },
+  {
+    "date": "3 de julio de 2026",
+    "description": "Inicio del proceso de proclamación"
+  },
+  {
+    "date": "7 de julio de 2026",
+    "description": "Cierre del proceso de proclamación (plazo definitivo, sin prórroga)"
+  },
+  {
+    "date": "Julio 2026",
+    "description": "Proclamación oficial del presidente electo por el Pleno del JNE"
+  },
+  {
+    "date": "28 de julio de 2026",
+    "description": "Juramento Presidencial"
+  }
+]

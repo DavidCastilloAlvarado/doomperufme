@@ -42,4 +42,19 @@ describe('About', () => {
     expect(screen.getByText(/Julio 2026/)).toBeTruthy();
     expect(screen.getByText(/28 de julio de 2026/)).toBeTruthy();
   });
+
+  it('renders cronograma descriptions', () => {
+    render(<About />);
+    expect(screen.getByText(/Primera vuelta electoral/)).toBeTruthy();
+    expect(screen.getByText(/Segunda vuelta electoral \(si aplica\)/)).toBeTruthy();
+    expect(screen.getByText(/Inicio del proceso de proclamación/)).toBeTruthy();
+    expect(screen.getByText(/Cierre del proceso de proclamación \(plazo definitivo, sin prórroga\)/)).toBeTruthy();
+    expect(screen.getByText(/Proclamación oficial del presidente electo por el Pleno del JNE/)).toBeTruthy();
+    const cronogramaList = screen.getByRole('list');
+    const items = cronogramaList.querySelectorAll('li');
+    expect(items).toHaveLength(6);
+    const lastItem = items[5];
+    expect(lastItem.textContent).toContain('28 de julio de 2026');
+    expect(lastItem.textContent).toContain('Juramento Presidencial');
+  });
 });

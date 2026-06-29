@@ -1,3 +1,10 @@
+import fs from 'fs';
+import path from 'path';
+
+const cronogramaData = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'public/data/about-cronograma-2026.json'), 'utf-8')
+) as Array<{ date: string; description: string }>;
+
 export default function About() {
   return (
     <section
@@ -53,60 +60,17 @@ export default function About() {
           </h3>
           <div className="max-w-2xl mx-auto">
             <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    12 de abril de 2026:
-                  </strong>{' '}
-                  Primera vuelta electoral
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    7 de junio de 2026:
-                  </strong>{' '}
-                  Segunda vuelta electoral (si aplica)
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    3 de julio de 2026:
-                  </strong>{' '}
-                  Inicio del proceso de proclamación
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    7 de julio de 2026:
-                  </strong>{' '}
-                  Cierre del proceso de proclamación (plazo definitivo, sin prórroga)
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    Julio 2026:
-                  </strong>{' '}
-                  Proclamación oficial del presidente electo por el Pleno del JNE
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[var(--color-accent1)] mt-1">▸</span>
-                <span className="text-[var(--color-primary2)]">
-                  <strong className="text-[var(--color-primary1)]">
-                    28 de julio de 2026:
-                  </strong>{' '}
-                  Juramento Presidencial
-                </span>
-              </li>
+              {cronogramaData.map((entry, index) => (
+                <li key={index} className="flex items-start gap-3">
+                  <span className="text-[var(--color-accent1)] mt-1">▸</span>
+                  <span className="text-[var(--color-primary2)]">
+                    <strong className="text-[var(--color-primary1)]">
+                      {entry.date}:
+                    </strong>{' '}
+                    {entry.description}
+                  </span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
