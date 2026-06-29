@@ -25,11 +25,11 @@ describe('About', () => {
   it('renders the contact email link', () => {
     render(<About />);
     const emailLink = screen.getByRole('link', {
-      name: 'david.castillo.comms.inbox@pm.me',
+      name: 'doomperu.comms.inbox@pm.me',
     });
     expect(emailLink).toBeTruthy();
     expect(emailLink.getAttribute('href')).toBe(
-      'mailto:david.castillo.comms.inbox@pm.me',
+      'mailto:doomperu.comms.inbox@pm.me',
     );
   });
 

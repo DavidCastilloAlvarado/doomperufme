@@ -17,3 +17,4 @@ generator/*.png
 generator/*.webp
 generator/*.jpg
 generator/*.jpeg
+.opencode
