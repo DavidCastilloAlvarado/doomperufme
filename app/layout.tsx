@@ -80,7 +80,7 @@ const orgSchema = {
   description: 'Seguimiento del Juramento Presidencial del Perú 2026',
   contactPoint: {
     '@type': 'ContactPoint',
-    email: 'david.castillo.comms.inbox@pm.me',
+    email: 'doomperu.comms.inbox@pm.me',
     contactType: 'customer service',
   },
 };
@@ -96,6 +96,11 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} antialiased`}
     >
       <GoogleAnalytics gaId="G-2CQKHTG2YW" />
+      <Script
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5408741906258224"
+        strategy="afterInteractive"
+        crossOrigin="anonymous"
+      />
       <body
         className="min-h-full font-[family-name:var(--font-space-grotesk)]"
       >

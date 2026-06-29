@@ -86,14 +86,14 @@ export default function About() {
 
         <div className="mt-12 text-center">
           <p className="text-[var(--color-primary2)] text-sm">
-            Contacto:{' '}
-            <a
-              href="mailto:david.castillo.comms.inbox@pm.me"
-              className="text-[var(--color-accent1)] hover:underline"
-            >
-              david.castillo.comms.inbox@pm.me
-            </a>
-          </p>
+             Contacto:{' '}
+             <a
+               href="mailto:doomperu.comms.inbox@pm.me"
+               className="text-[var(--color-accent1)] hover:underline"
+             >
+               doomperu.comms.inbox@pm.me
+             </a>
+           </p>
         </div>
       </div>
     </section>

@@ -56,7 +56,7 @@ export default function TermsPage() {
               3. Limitación de responsabilidad
             </h2>
             <p className="text-[var(--color-primary2)] leading-relaxed">
-              Doom Perú y su propietario, David Castillo, no serán
+               Doom Perú y su propietario, El administrador, no serán
               responsables de ningún daño directo, indirecto, incidental o
               consequential que resulte del uso o la imposibilidad de usar este
               sitio web, incluyendo pero no limitado a errores u omisiones en el
@@ -129,11 +129,11 @@ export default function TermsPage() {
               Para consultas sobre estos términos y condiciones, puede
               contactarnos en{' '}
               <a
-                href="mailto:david.castillo.comms.inbox@pm.me"
-                className="text-[var(--color-accent1)] hover:underline"
-              >
-                david.castillo.comms.inbox@pm.me
-              </a>
+                 href="mailto:doomperu.comms.inbox@pm.me"
+                 className="text-[var(--color-accent1)] hover:underline"
+               >
+                 doomperu.comms.inbox@pm.me
+               </a>
               .
             </p>
           </div>

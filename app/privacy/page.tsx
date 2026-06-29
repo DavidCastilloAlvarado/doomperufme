@@ -20,21 +20,21 @@ export default function PrivacyPage() {
               1. Responsable del tratamiento de datos
             </h2>
             <p className="text-[var(--color-primary2)] leading-relaxed">
-              El responsable del tratamiento de los datos personales es David
-              Castillo, propietario y operador de Doom Perú{' '}
+              El responsable del tratamiento de los datos personales es El
+              administrador, propietario y operador de Doom Perú{' '}
               <a
-                href="https://www.doomperu.com"
-                className="text-[var(--color-accent1)] hover:underline"
-              >
-                www.doomperu.com
-              </a>
+                 href="mailto:doomperu.comms.inbox@pm.me"
+                 className="text-[var(--color-accent1)] hover:underline"
+               >
+                 doomperu.comms.inbox@pm.me
+               </a>
               . Para consultas relacionadas con esta política, puede contactarnos
               en{' '}
               <a
-                href="mailto:david.castillo.comms.inbox@pm.me"
+                href="mailto:doomperu.comms.inbox@pm.me"
                 className="text-[var(--color-accent1)] hover:underline"
               >
-                david.castillo.comms.inbox@pm.me
+                doomperu.comms.inbox@pm.me
               </a>
               .
             </p>
@@ -45,12 +45,11 @@ export default function PrivacyPage() {
               2. ¿Qué datos recopilamos?
             </h2>
             <p className="text-[var(--color-primary2)] leading-relaxed">
-              Nuestro sitio web no recopila datos personales directamente. No
-              requerimos registro de usuarios, ni formulario de contacto. Los
-              únicos datos que se generan durante su visita son datos de
-              navegación analítica a través de herramientas de terceros como
-              Google Analytics.
-            </p>
+               Nuestro sitio web no recopila ni almacena datos personales de
+               ningún tipo. No requerimos registro de usuarios, ni formulario
+               de contacto, ni cookies de seguimiento. Toda la información que
+               se genera durante su visita es completamente anónima.
+             </p>
           </div>
 
           <div className="mb-8">
@@ -100,14 +99,14 @@ export default function PrivacyPage() {
               Usted tiene derecho a acceder, rectificar, suprimir y limitar el
               tratamiento de sus datos personales. Para ejercer estos derechos,
               puede contactarnos en{' '}
-              <a
-                href="mailto:david.castillo.comms.inbox@pm.me"
-                className="text-[var(--color-accent1)] hover:underline"
-              >
-                david.castillo.comms.inbox@pm.me
-              </a>
-              . También puede oponerse al rastreo de Google Analytics siguiendo
-              las instrucciones en el sitio web de Google.
+             <a
+                 href="mailto:doomperu.comms.inbox@pm.me"
+                 className="text-[var(--color-accent1)] hover:underline"
+               >
+                 doomperu.comms.inbox@pm.me
+               </a>
+               . También puede oponerse al rastreo de Google Analytics siguiendo
+               las instrucciones en el sitio web de Google.
             </p>
           </div>
 
