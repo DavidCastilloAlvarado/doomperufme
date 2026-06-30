@@ -19,7 +19,7 @@ export default async function Economia() {
   const items: EconomiaItem[] = JSON.parse(data);
 
   return (
-    <section id="economia" className="min-h-screen bg-[var(--color-background3)] px-4 py-20">
+    <section id="economia" className="bg-[var(--color-background3)] px-4 py-20">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-16 text-[var(--color-primary1)]">
           ECONOMÍA

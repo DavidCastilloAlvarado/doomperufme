@@ -49,22 +49,20 @@ export default function EconomiaClient({ items }: EconomiaClientProps) {
   const borderColor = (category: EconomiaItem['category']) =>
     category === 'negative' ? 'border-red-500/20' : 'border-emerald-500/20';
 
+  // Merge into alternating array (negative first in each pair)
+  const mergedItems: EconomiaItem[] = [];
+  const maxLen = Math.max(negativeItems.length, positiveItems.length);
+  for (let i = 0; i < maxLen; i++) {
+    if (negativeItems[i]) mergedItems.push(negativeItems[i]);
+    if (positiveItems[i]) mergedItems.push(positiveItems[i]);
+  }
+
   return (
     <FadeInOnScroll>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {/* Columna izquierda: negativa */}
-        <div className="md:order-1 space-y-8">
-          {negativeItems.map((item) => (
-            <Card key={item.id} item={item} borderColor={borderColor(item.category)} />
-          ))}
-        </div>
-
-        {/* Columna derecha: positiva */}
-        <div className="md:order-2 space-y-8">
-          {positiveItems.map((item) => (
-            <Card key={item.id} item={item} borderColor={borderColor(item.category)} />
-          ))}
-        </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch auto-rows-max">
+        {mergedItems.map((item) => (
+          <Card key={item.id} item={item} borderColor={borderColor(item.category)} />
+        ))}
       </div>
     </FadeInOnScroll>
   );
