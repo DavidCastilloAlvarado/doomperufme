@@ -8,7 +8,7 @@ import Image from 'next/image';
 const homeSections = [
   { label: 'Inicio', id: 'hero' },
   { label: 'Noticias', id: 'news' },
-  { label: 'Dualidad', id: 'duality' },
+  { label: 'Economía', id: 'economia' },
   { label: 'Acerca de', id: 'about' },
 ];
 

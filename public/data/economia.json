@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Consejo Fiscal advierte que el Perú podría perder el grado de inversión en 2031 por leyes de gasto y exoneraciones tributarias a empresas",
+    "date": "2026-04-30",
+    "url": "https://larepublica.pe/economia/2026/04/30/consejo-fiscal-advierte-que-el-peru-podria-perder-el-grado-de-inversion-en-2031-por-leyes-de-gasto-y-exoneraciones-tributarias-a-empresas-hnews-2282590",
+    "source": "La República",
+    "category": "negative",
+    "summary": "Alonso Segura, presidente del Consejo Fiscal, advirtió que el Perú podría perder el grado de inversión en 5 años debido a leyes de gasto y exoneraciones tributarias sin financiamiento.",
+    "image": "/images/economia/la-republica-grado-inversion.png"
+  },
+  {
+    "id": 2,
+    "title": "Sol: ¿sigue siendo la moneda más fuerte en la región o qué país lo destronó?",
+    "date": "2026-06-29",
+    "url": "https://gestion.pe/tu-dinero/sol-sigue-siendo-moneda-mas-fuerte-en-la-region-o-que-pais-lo-destrono-noticia/",
+    "source": "Gestión",
+    "category": "positive",
+    "summary": "El sol peruano mantiene su reputación de estabilidad a largo plazo (3.5% de apreciación frente al dólar desde 2000), aunque en el corto plazo el dólar se ha apreciado más frente al sol en 2026.",
+    "image": "/images/economia/gestion-sol-moneda-fuerte.png"
+  }
+]

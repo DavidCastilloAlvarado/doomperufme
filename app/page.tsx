@@ -1,6 +1,6 @@
 import Hero from './components/Hero/Hero';
 import News from './components/News/News';
-import Duality from './components/Duality/Duality';
+import Economia from './components/Economia/Economia';
 import About from './components/About/About';
 
 export default function Home() {
@@ -8,7 +8,7 @@ export default function Home() {
     <>
       <Hero />
       <News />
-      <Duality />
+      <Economia />
       <About />
     </>
   );

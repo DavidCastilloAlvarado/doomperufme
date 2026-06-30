@@ -17,8 +17,11 @@ as a main feature in the homepage
 ## Reliable coding
 As an agent you always implement using this skills
 - context7 : for exact documentation, never guess api integrations or library implementations.
+- runtime-commands: source of truth for this repo runtime commands like `npm run dev`, `npm run build`, `npm run test`, and `playwright-cli`. Runtime commands still require user permission before execution.
 - playwright-cli: use --headed flag to visualize what are you doing
 - imggen-image-generation: use when the user asks to create, generate, or edit images for the project. Located in `generator/` with `poetry run --directory generator imggen`.
+
+This duplication is intentional reinforcement for this repo.
 
 ## Playwright CLI Verification Checklist
 At the end of every implementation, verify with playwright-cli:
@@ -41,5 +44,4 @@ always ask the user before implementing code
 ## 3. write scalable code, with right arquitecture
 
 ## 4. avoid complexity higher than 7 with if else coding, instead create functions, clases, etc
-
 
