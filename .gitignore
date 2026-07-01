@@ -17,5 +17,7 @@ generator/*.png
 generator/*.webp
 generator/*.jpg
 generator/*.jpeg
-.opencode
+.opencode/*
+!.opencode/agents/
+!.opencode/skills/
 __pycache__/
